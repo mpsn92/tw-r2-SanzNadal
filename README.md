@@ -1,16 +1,76 @@
-# React + Vite
+# TW-R2 · Configurador de presupuesto de un PC
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplicación interactiva para montar un ordenador pieza a pieza, desarrollada con **React** (Vite) y **Tailwind CSS**. Calcula el precio total con IVA, detecta incompatibilidades básicas (socket de procesador/placa y potencia de la fuente) y permite guardar hasta 3 configuraciones en `localStorage`, cargarlas, compararlas y filtrar piezas por gama de precio.
 
-Currently, two official plugins are available:
+**Autor/a:** Mari Paz Sanz Nadal
+**Asignatura:** Diseño de interfaces
+**Curso:** DAW
+**Código del ejercicio:** TW-R2
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Tecnologías utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- [React 18](https://react.dev/) con [Vite](https://vitejs.dev/).
+- [Tailwind CSS v4](https://tailwindcss.com/) integrado mediante el plugin oficial `@tailwindcss/vite`.
+- JavaScript moderno (Hooks: `useState`, `useMemo`, `useEffect`).
+- `localStorage` para persistencia de configuraciones guardadas.
+- **Sin archivos CSS propios**: todo el diseño se ha maquetado con clases de utilidad de Tailwind.
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Requisitos previos
+
+- **Node.js** en versión LTS (≥ 18) y **npm** instalados.
+- Editor recomendado: Visual Studio Code.
+- Git configurado y cuenta en GitHub o GitLab.
+
+---
+
+## Instalación y ejecución
+
+1. Clona el repositorio:
+
+   ```bash
+   git clone https://github.com/[tu-usuario]/tw-r2-[apellido].git
+   cd tw-r2-[apellido]
+   ```
+
+2. Instala las dependencias:
+
+```
+bash
+npm install
+```
+
+3. Arranca el servidor de desarrollo:
+
+**bash**
+
+```
+npm run dev
+```
+
+4. Genera la build de producción:
+
+**bash**
+
+```
+npm run build
+npm run preview
+```
+
+tw-r2-[apellido]/
+├── src/
+│ ├── components/
+│ │ ├── ComponentCard.jsx
+│ │ ├── CategorySection.jsx
+│ │ └── SummarySidebar.jsx
+│ ├── data/
+│ │ └── componentes.json
+│ ├── App.jsx
+│ ├── index.css
+│ └── main.jsx
+├── vite.config.js  
+├── package.json
+└── README.md
